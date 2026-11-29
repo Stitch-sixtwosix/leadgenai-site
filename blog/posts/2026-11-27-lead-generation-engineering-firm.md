@@ -26,7 +26,7 @@ Start with a narrow, testable description of a client. Most engineering firms ha
 
 1. **Owners.** The organization that will own and operate the asset: manufacturers, utilities, municipalities, hospitals, universities, data center operators, food processors.
 2. **Prime design firms.** Architects or larger engineering firms that subcontract disciplines such as MEP, structural or fire protection.
-3. **Contractors.** Design-build and specialty contractors who need engineers of record.
+3. **Contractors.** Design-build and [specialty contractors](/blog/outbound-for-specialty-contractors/) who need engineers of record.
 
 For each type, write rules someone else could apply without asking you: industry, the physical or regulatory fact that creates the need, size and geography. For example, a process safety engineering firm might define its owner market as "food, wood, metal and plastics facilities in the Midwest that handle combustible dust, with at least one site over 75 employees." That single sentence turns into a countable list. If you want the full method for counting, the guide on [market sizing for a niche business](/blog/total-addressable-market-niche-business/) walks through it.
 

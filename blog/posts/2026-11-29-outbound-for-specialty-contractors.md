@@ -33,7 +33,7 @@ For each group, write down the filters that matter: geography (how far your crew
 
 Projects leave a public trail long before sub bids go out. The point of tracking these is to talk to the owner or GC while decisions are still open.
 
-- **Building permits and plan review filings.** New construction, additions and tenant improvements usually show up in city or county permit data. The applicant and the GC are often named.
+- **Building permits and plan review filings.** New construction, additions and tenant improvements usually show up in city or county permit data. The applicant and the GC are often named. Our guide on [how to use building permits to find B2B leads](/blog/building-permits-b2b-leads/) covers filtering and outreach in detail.
 - **Zoning, site plan and planning commission agendas.** These appear months before permits and name the owner, the architect and sometimes the engineer.
 - **Owner announcements.** Plant expansions, new distribution centers, hospital towers and campus projects are often announced in press releases, local business press and economic development agency updates, sometimes with incentive packages attached.
 - **Capital plans and board minutes.** School districts, universities, hospitals and municipalities publish capital improvement plans that list projects years ahead.

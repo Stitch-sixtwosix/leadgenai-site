@@ -40,7 +40,7 @@ For most industrial suppliers this list lands somewhere between a few hundred an
 Plants rarely announce that they are shopping for a supplier. They do announce, file or post the changes that create the need. These are the signals worth watching for industrial suppliers:
 
 - **Expansions and new lines.** Local economic development announcements, incentive approvals, groundbreakings and press releases about added capacity. A new line means new equipment, new consumables and often new vendors.
-- **Permits.** Building and mechanical permits for additions, and air or wastewater permit applications or modifications. An air permit modification at a coating plant is a strong hint about new ovens, booths or control equipment.
+- **Permits.** Building and mechanical permits for additions, and air or wastewater permit applications or modifications. An air permit modification at a coating plant is a strong hint about new ovens, booths or control equipment. See [how to use building permits to find B2B leads](/blog/building-permits-b2b-leads/) for a weekly process.
 - **Hiring.** Job posts for maintenance technicians, reliability engineers, process engineers, EHS managers or a new plant manager. A run of maintenance hires often means equipment is being added or a team is being rebuilt.
 - **Leadership changes.** A new plant manager, operations director or purchasing lead. New people review vendors, and they bring suppliers they trust from their last job.
 - **Compliance events.** Public inspection findings, consent orders or new rules that apply to the plant's process. A dust hazard analysis requirement or a wastewater limit change creates a project with a deadline.

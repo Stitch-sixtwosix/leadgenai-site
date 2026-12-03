@@ -39,7 +39,7 @@ A job posting is a company describing its plans in detail, in public, for free. 
 Before a company can build, expand or change a process, it usually has to ask someone for permission, and the request is a public record.
 
 - **Building permits** show new construction, additions and fit-outs, with a declared project value and often the contractor's name. Most cities and counties publish them through an online portal. Specialty contractors can use them to get on bid lists early; see [outbound for specialty contractors](/blog/outbound-for-specialty-contractors/). For a step-by-step permit process, see [how to use building permits to find B2B leads](/blog/building-permits-b2b-leads/).
-- **Environmental permits** (air, wastewater, stormwater) show new or changed processes. The EPA's ECHO database lists regulated facilities, their permits and compliance history; state environmental agencies publish applications and public notices.
+- **Environmental permits** (air, wastewater, stormwater) show new or changed processes. The EPA's ECHO database lists regulated facilities, their permits and compliance history; state environmental agencies publish applications and public notices. For labs, these are core demand signals; see [lead generation for testing and certification labs](/blog/lead-generation-testing-certification-labs/).
 
 Permits are among the earliest signals available. An air permit application for a new coating line can be filed a year before the line runs.
 

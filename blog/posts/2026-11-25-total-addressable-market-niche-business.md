@@ -76,7 +76,7 @@ The count gives you the size of the market. Timing tells you which part of it is
 Sort your list into three groups and revisit it every week:
 
 - **In market now.** A public signal shows a likely purchase: an expansion permit, a job posting for the role that owns your problem, a new plant manager, an inspection finding, a published RFP, a funding round, a lost certification. See our list of [B2B buying signals](/blog/b2b-buying-signals/) for what to track and where.
-- **Due soon.** The account is near the end of a cycle you can estimate: a contract renewal, a recertification date, equipment reaching the end of its typical service life, a five-year review.
+- **Due soon.** The account is near the end of a cycle you can estimate: a contract renewal, a recertification date, equipment reaching the end of its typical service life, a five-year review. Testing and certification firms can plan around these cycles; see [lead generation for testing and certification labs](/blog/lead-generation-testing-certification-labs/).
 - **Not now.** Fits the rules, nothing indicates a purchase. Keep them on a low-effort contact rhythm and keep watching.
 
 The in-market group is where direct outreach pays off. A focused message to the right four or five people at a facility that just filed for an expansion will usually do better than the same message sent to everyone on the list.

@@ -97,7 +97,7 @@ A raw feed of signals is noise. A simple score makes it usable.
 
 **Freshness.** Signals expire. A reasonable default: full value for 30 days, half value up to 90 days, nothing after 180. Adjust to your sales cycle; a permit for a two-year construction project stays useful longer than a job posting.
 
-**Stacking.** Two different signals at one account are worth more than their sum. A building permit plus a posting for a process engineer plus a new operations leader is a company in the middle of a project.
+**Stacking.** Two different signals at one account are worth more than their sum. A building permit plus a posting for a process engineer plus a new operations leader is a company in the middle of a project. For how manufacturers turn stacked signals into a tiered target list, see [account based prospecting for manufacturers](/blog/account-based-prospecting-manufacturers/).
 
 Then sort accounts into three groups:
 

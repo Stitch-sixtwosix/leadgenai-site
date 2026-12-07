@@ -42,7 +42,7 @@ No single source will give you the whole market. Use two or three and reconcile 
 
 Merge the sources, remove duplicates (the same company appears under different names and at different addresses), and apply the exclusions. What remains is your addressable account list.
 
-Expect this count to be smaller than you guessed. Owners of niche businesses often describe their market as "thousands of companies" and find a few hundred that actually fit once the rules are applied. That is not bad news. A market of a few hundred accounts can be covered properly by a small team.
+Expect this count to be smaller than you guessed. Owners of niche businesses often describe their market as "thousands of companies" and find a few hundred that actually fit once the rules are applied. That is not bad news. A market of a few hundred accounts can be covered properly by a small team. (How to work a list that size without burning it is covered in [how to prospect when your market is under 1,000 companies](/blog/prospecting-small-b2b-market/).)
 
 ## Step 3: Count sites and buyers, not just companies
 

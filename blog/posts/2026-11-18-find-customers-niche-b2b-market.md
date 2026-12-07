@@ -7,7 +7,7 @@ keywords: how to find customers in a niche B2B market, niche B2B lead generation
 ---
 If you sell calibration services to medical device plants, or dust collection systems to grain elevators, the usual advice on how to find customers in a niche B2B market does not fit. That advice assumes a large audience: run ads, publish content, send a few thousand emails, and enough people will raise their hands. Your market might be 800 companies. There is nobody to "scale" to, and most of the people who matter never click an ad.
 
-The good news is that a small market can be known completely. You can list every company in it, watch each one for signs that a purchase is coming, and know the names of the people who decide. This post walks through that method step by step.
+The good news is that a small market can be known completely. You can list every company in it, watch each one for signs that a purchase is coming, and know the names of the people who decide. This post walks through that method step by step. For the weekly routine that keeps it going, see [how to prospect when your market is under 1,000 companies](/blog/prospecting-small-b2b-market/).
 
 ## Why the usual playbook fails in small markets
 

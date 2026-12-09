@@ -60,7 +60,7 @@ A new plant manager, VP of operations, engineering director or quality head typi
 A problem with a deadline is the strongest reason to buy.
 
 - **Inspections and violations.** OSHA publishes inspection records by establishment. EPA ECHO shows violations and enforcement actions. The FDA publishes warning letters and inspection classifications.
-- **Certification activity.** A company announcing it is pursuing ISO 9001, AS9100, ISO 17025 or a customer-required standard has a list of gaps to close. Accreditation bodies publish who holds what, so new entries and scope changes are visible.
+- **Certification activity.** A company announcing it is pursuing ISO 9001, AS9100, ISO 17025 or a customer-required standard has a list of gaps to close. Accreditation bodies publish who holds what, so new entries and scope changes are visible. For a full method, see [how to find companies that need ISO certification](/blog/find-companies-that-need-iso-certification/).
 
 Handle these with care in outreach. Nobody enjoys a stranger opening with their violation. Lead with the requirement and the fix, not the finding.
 

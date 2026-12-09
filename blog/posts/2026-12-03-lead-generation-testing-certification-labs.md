@@ -50,7 +50,7 @@ This is where lead generation for testing and certification labs actually happen
 **Compliance pressure**
 
 - Publicly posted enforcement actions, warning letters, recalls or notices of violation. A company that just received one is reviewing every vendor in its compliance chain.
-- Failed or lapsed certifications. Certification bodies and accreditation bodies publish directories, and a company or lab disappearing from one is a signal worth checking.
+- Failed or lapsed certifications. Certification bodies and accreditation bodies publish directories, and a company or lab disappearing from one is a signal worth checking. Certification bodies can apply the same approach described in [how to find companies that need ISO certification](/blog/find-companies-that-need-iso-certification/).
 
 **Commercial events**
 

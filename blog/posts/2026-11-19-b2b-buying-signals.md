@@ -32,7 +32,7 @@ A job posting is a company describing its plans in detail, in public, for free. 
 - A cluster of operator or technician postings at one site means added capacity or a new shift.
 - The body text names equipment, software, standards and certifications the company runs or wants.
 
-**Where:** the company's own careers page, the large job boards, and state workforce job banks.
+**Where:** the company's own careers page, the large job boards, and state workforce job banks. How to read and score postings is covered in [job postings as a sales trigger](/blog/job-postings-sales-trigger/).
 
 ### 2. Permits and regulatory filings
 

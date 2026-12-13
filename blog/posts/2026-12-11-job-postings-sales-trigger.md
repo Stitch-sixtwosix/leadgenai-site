@@ -100,7 +100,7 @@ A better sequence:
 - Save the full text of every relevant posting; postings get taken down, and the body is where the value is.
 - Score each one with the sheet above and only work the top tier.
 - Look for a second signal (permit, expansion, leadership change, new certification) before treating a mid-score account as hot.
-- Map the hiring manager and the wider buying group before any outreach.
+- Map the hiring manager and the wider buying group before any outreach (see [how to map a B2B buying committee](/blog/map-b2b-buying-committee/)).
 - Send something useful about the problem the role exists to solve.
 - Schedule a follow-up for the new hire's arrival.
 - Review once a month: which hiring signals led to real conversations? Adjust the role list.

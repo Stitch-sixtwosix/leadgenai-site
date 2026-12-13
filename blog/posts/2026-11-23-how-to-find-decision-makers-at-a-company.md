@@ -11,7 +11,7 @@ This post is a method for niche B2B markets: decide which roles you need, find t
 
 ## Why "the decision maker" is the wrong target
 
-There is rarely one decision maker. Gartner's research on B2B buying has for years put the typical buying group for a complex purchase at six to ten people. In a small or mid-sized company the number is lower, but the roles still exist, even when one person holds two of them.
+There is rarely one decision maker. Gartner's research on B2B buying has for years put the typical buying group for a complex purchase at six to ten people. In a small or mid-sized company the number is lower, but the roles still exist, even when one person holds two of them. Once you have the names, [map the buying committee](/blog/map-b2b-buying-committee/) so you can see who supports you and where the gaps are.
 
 For most technical sales, the roles are:
 

@@ -42,7 +42,7 @@ You have three options, and most teams end up combining them.
 2. **Building department search tools.** Smaller jurisdictions often have a permit lookup on their website but no bulk export. These are slower to work with but still public.
 3. **Commercial aggregators.** Several data companies collect permits from thousands of building departments and normalize them. They save time across a wide geography; check how often they refresh, which jurisdictions they actually cover, and whether they include commercial project descriptions and valuations before you pay.
 
-Alongside permits, look at the filings that come before them: zoning applications, site plan reviews, planning commission agendas, and state environmental permits such as air or stormwater applications. These often surface the same projects earlier, and they name the owner and the engineer.
+Alongside permits, look at the filings that come before them: zoning applications, site plan reviews, planning commission agendas, and state environmental permits such as air or stormwater applications. These often surface the same projects earlier, and they name the owner and the engineer. Environmental permit and compliance records for existing plants are covered in [the EPA ECHO database for sales prospecting](/blog/epa-echo-database-sales-prospecting/).
 
 ## How to use building permits to find B2B leads: a step-by-step process
 

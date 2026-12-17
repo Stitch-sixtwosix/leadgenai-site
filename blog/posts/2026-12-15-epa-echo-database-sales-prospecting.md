@@ -52,7 +52,7 @@ The web interface has a facility search with filters for program, geography, ind
 
 For a regional specialist, this usually turns tens of thousands of regulated sites into a few hundred that fit and a few dozen with an active issue. That is a list a small team can actually work.
 
-If you want it running every week instead of once, the ECHO downloads and web services let you pull the same filters on a schedule and compare against last week's snapshot, so you only look at what changed.
+If you want it running every week instead of once, the ECHO downloads and web services let you pull the same filters on a schedule and compare against last week's snapshot, so you only look at what changed. ECHO is one of several federal and state sources worth watching this way; see [B2B intent signals from public records](/blog/b2b-intent-signals-public-records/) for the others.
 
 ## Worked example: an industrial wastewater supplier
 

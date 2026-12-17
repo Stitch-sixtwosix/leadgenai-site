@@ -7,7 +7,7 @@ keywords: B2B buying signals, buying signals B2B, sales trigger events, public r
 ---
 Most writing about B2B buying signals is about software: who visited your pricing page, who downloaded a white paper, which accounts a data vendor says are "surging" on a topic. If you sell emissions testing, process piping or a compliance platform for food plants, those signals barely exist. Your buyers do not research in public. They ask a peer, call the supplier they already know, and send out a request for quotes when the decision is mostly made.
 
-They do leave a trail, though. It is in permits, job postings, filings, inspection records and announcements, and it usually appears months before anyone asks for a quote. This post is a working list of those signals: what each one means, where to find it, how to score it and what to do when one shows up.
+They do leave a trail, though. It is in permits, job postings, filings, inspection records and announcements, and it usually appears months before anyone asks for a quote. This post is a working list of those signals: what each one means, where to find it, how to score it and what to do when one shows up. For a source-by-source view of the filings themselves, see [B2B intent signals from public records](/blog/b2b-intent-signals-public-records/).
 
 ## What counts as a buying signal
 

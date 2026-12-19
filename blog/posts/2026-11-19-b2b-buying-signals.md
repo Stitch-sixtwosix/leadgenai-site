@@ -47,7 +47,7 @@ Permits are among the earliest signals available. An air permit application for 
 
 - **State and local incentive awards.** Economic development agencies announce the company, the site, the investment and the promised job count.
 - **Funding.** Private companies raising money in the US generally file a Form D with the SEC, searchable in EDGAR. Announced rounds and acquisitions show up in trade press.
-- **Equipment financing.** UCC filings, held by each state's secretary of state, record liens on financed equipment. They show a company has just bought machinery, and sometimes what kind.
+- **Equipment financing.** UCC filings, held by each state's secretary of state, record liens on financed equipment. They show a company has just bought machinery, and sometimes what kind. See [UCC filings as sales leads for equipment sellers](/blog/ucc-filings-sales-leads-equipment-sellers/).
 
 ### 4. Leadership changes
 

@@ -39,7 +39,7 @@ Group records by what they say about a company's next twelve months. Most niche 
 
 ### Financing intent: money is being committed to assets
 
-- **UCC filings.** When a lender takes a security interest in equipment, a UCC-1 financing statement is filed with the secretary of state. It names the debtor, the secured party and often describes the collateral. A new filing from an equipment lender can mean a recent purchase; an expiring one can mean a replacement cycle.
+- **UCC filings.** When a lender takes a security interest in equipment, a UCC-1 financing statement is filed with the secretary of state. It names the debtor, the secured party and often describes the collateral. A new filing from an equipment lender can mean a recent purchase; an expiring one can mean a replacement cycle. More in [UCC filings as sales leads](/blog/ucc-filings-sales-leads-equipment-sellers/).
 - **Bond issues and public financing.** Municipal utilities, hospitals and schools publish bond documents that list the projects being funded.
 
 ### Procurement intent: the buying process has formally started

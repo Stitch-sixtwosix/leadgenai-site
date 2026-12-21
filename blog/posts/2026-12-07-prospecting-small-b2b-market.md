@@ -33,7 +33,7 @@ Start from sources specific to your industry rather than general contact databas
 - **Testing and certification firms:** accreditation body directories, certified company registries, FDA or FAA registration databases.
 - **Vertical software:** state agency license lists for the vertical you serve (clinics, dealers, labs, carriers), association directories.
 
-Merge, de-duplicate and keep one row per company with location, size indicators and the reason it fits. If you have not sized the market properly yet, our guide on [total addressable market for a niche business](/blog/total-addressable-market-niche-business/) walks through counting it from public sources.
+Merge, de-duplicate and keep one row per company with location, size indicators and the reason it fits. If your fit rules are still loose, start with [how to build an ideal customer profile for a small market](/blog/ideal-customer-profile-small-market/). If you have not sized the market properly yet, our guide on [total addressable market for a niche business](/blog/total-addressable-market-niche-business/) walks through counting it from public sources.
 
 The test for whether the list is complete: pick five companies you already know are good fits (current customers, lost deals, competitors' customers). If any of them is missing, your sources have a gap.
 

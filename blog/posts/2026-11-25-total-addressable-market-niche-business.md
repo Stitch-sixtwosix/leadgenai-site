@@ -17,7 +17,7 @@ The standard method works top-down: total industry spend, times the share that f
 - **It hides the count.** A $40 million market could be 4,000 buyers spending $10k or 40 buyers spending $1 million. Those are two completely different sales problems, and the dollar figure does not tell you which one you have.
 - **It does not point anywhere.** Even if the number is right, it gives you no names. You still have to build the list.
 
-A bottom-up count fixes all three. Data vendors describe the same basic formula: number of companies that fit your ideal customer profile, times what each would typically spend with you per year. The difference in a niche market is that you can actually do the first half by hand and check it.
+A bottom-up count fixes all three. Data vendors describe the same basic formula: number of companies that fit your ideal customer profile (see [how to build an ideal customer profile for a small market](/blog/ideal-customer-profile-small-market/)), times what each would typically spend with you per year. The difference in a niche market is that you can actually do the first half by hand and check it.
 
 ## Step 1: Write the fit rules before you count anything
 

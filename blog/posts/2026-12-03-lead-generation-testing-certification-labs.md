@@ -68,7 +68,7 @@ You do not need all of these. Pick the five to eight that best predict demand fo
 A testing or certification decision usually involves several of these roles:
 
 - **Quality manager or director.** Owns the quality system, audits and supplier approvals. Usually the main point of contact.
-- **Regulatory affairs or compliance lead.** Owns the obligation the testing serves. In regulated industries, often the person who decides which labs are acceptable.
+- **Regulatory affairs or compliance lead.** Owns the obligation the testing serves; the same people hire compliance consultants, as we cover in [lead generation for compliance consulting firms](/blog/lead-generation-compliance-consulting-firms/). In regulated industries, often the person who decides which labs are acceptable.
 - **EHS manager.** Owns environmental and workplace monitoring, permits and reporting.
 - **Plant or operations manager.** Cares about turnaround and downtime, especially for calibration and inspection.
 - **Engineering or R&D lead.** Specifies tests for new products and qualification work.

@@ -78,7 +78,7 @@ ECHO lists facility names and addresses, not people. You still have to find the 
 - **Corporate environmental director.** At multi-site companies, often controls approved vendors and capital budgets.
 - **Operations VP or owner.** In smaller private companies, enforcement goes straight to the top.
 
-Reach several of them, each with a message about what they care about: the EHS manager cares about the permit, the plant manager about downtime and risk, the owner about cost and exposure.
+Reach several of them, each with a message about what they care about: the EHS manager cares about the permit, the plant manager about downtime and risk, the owner about cost and exposure. If you run a consultancy, our guide to [lead generation for compliance consulting firms](/blog/lead-generation-compliance-consulting-firms/) covers the other signals and roles worth tracking.
 
 ## A weekly ECHO prospecting checklist
 

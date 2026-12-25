@@ -16,7 +16,7 @@ Volume outreach works by treating prospects as interchangeable. In a market of 6
 Three things go wrong when you run volume tactics on a small list:
 
 - **You run out of list.** A typical cold email sequence sends three to five messages. Run that across 800 companies and you have contacted your entire market in a quarter, mostly at the wrong time.
-- **You burn reputation.** In tight industries, buyers meet at the same trade shows, sit on the same standards committees and share vendors. A generic sequence that reaches five people at one plant gets noticed, and not in a good way.
+- **You burn reputation.** In tight industries, buyers meet at the same trade shows, sit on the same standards committees and share vendors. A generic sequence that reaches five people at one plant gets noticed, and not in a good way. We break down the other ways it goes wrong in [why cold email fails in technical B2B markets](/blog/why-cold-email-fails-technical-b2b/).
 - **Timing beats volume.** Most of your market is not buying this quarter. A capital equipment purchase, a supplier change or a compliance project happens on a cycle of years. Hitting an account outside its window wastes the contact; hitting it inside the window is worth more than a hundred untimed emails.
 
 So the goal changes. You are not trying to touch as many companies as possible. You are trying to be known, credible and present at every account when it starts to move.

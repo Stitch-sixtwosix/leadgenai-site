@@ -61,7 +61,7 @@ A common outbound mistake is sending everything to one inbox: the GC's general e
 - **Capital projects or construction manager.** Runs the big projects and works with the GC.
 - **Procurement.** Controls vendor approval.
 
-You won't reach all of them at every account. But reaching two or three per account, each with a message about what they care about, is very different from one generic email to an estimating inbox.
+You won't reach all of them at every account. But reaching two or three per account, each with a message about what they care about, is very different from one generic email to an estimating inbox. (For the full list of reasons generic email gets ignored, see [why cold email fails in technical B2B markets](/blog/why-cold-email-fails-technical-b2b/).)
 
 ## Step 4: Send something worth reading
 

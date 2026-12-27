@@ -90,6 +90,8 @@ Take a company that sells industrial wastewater treatment equipment to food and 
 
 If you answer "no" to more than two of these, the channel is not your problem.
 
+If your growth so far has come mostly from word of mouth, the companion guide on [how to get B2B leads without referrals](/blog/b2b-leads-without-referrals/) lays out a 30-day plan for building pipeline you control.
+
 ## How a lead system fixes this
 
 Cold email fails in technical B2B markets because it is usually run as a volume game in a market that can't absorb volume. What works is a system built around the market itself: a live map of every company that fits your ideal customer profile, tracking of the public buying signals that show which of them have a reason to change now, the six to ten people in each buying group, and outreach infrastructure and messaging your own team uses to reach those people directly, with weekly reporting on what is working.

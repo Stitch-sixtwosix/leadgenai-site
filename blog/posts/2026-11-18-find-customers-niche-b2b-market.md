@@ -107,7 +107,7 @@ The numbers here are illustrative, but the shape is typical: a market you can co
 - Every first message states the specific reason we are writing now.
 - We review weekly: accounts in market, people reached, conversations started.
 
-If you can tick all seven, you have a lead system. If you can tick two or three, that is normal, and it explains why growth still depends on referrals.
+If you can tick all seven, you have a lead system. If you can tick two or three, that is normal, and it explains why growth still depends on referrals. (For a step-by-step way out of that, see [how to get B2B leads without referrals](/blog/b2b-leads-without-referrals/).)
 
 ## Where a lead system fits
 

@@ -105,7 +105,7 @@ A map built once and left alone goes wrong within a quarter, mostly through job 
 
 - **Update after every reply, meeting or bounce.** That's the moment you learn something; write it down then, not at month end.
 - **Recheck names every 90 days** on accounts with an active trigger, and every six months on the rest.
-- **Treat departures as signals.** A new plant manager or a new purchasing lead is a reason to reach out, not just a row to edit.
+- **Treat departures as signals.** A new plant manager or a new purchasing lead is a reason to reach out, not just a row to edit. At accounts served by a competitor, a new arrival is often the best opening; see [how to win customers from a competitor](/blog/win-customers-from-competitor-b2b/).
 - **Don't map everyone at once.** Build full maps for accounts with a current trigger. Keep a one-line placeholder for the rest of your market until something moves.
 - **Store the source.** "Found on 2026 air permit renewal" lets someone else verify in a minute.
 

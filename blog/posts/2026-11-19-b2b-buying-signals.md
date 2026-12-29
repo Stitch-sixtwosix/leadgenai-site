@@ -105,7 +105,7 @@ Then sort accounts into three groups:
 - **Warming:** one signal. Watch closely and research the people.
 - **In market:** two or more signals, or one strong one. Reach out this week.
 
-In a market of 800 companies, the in-market group in any given week is typically a few dozen accounts. That is a list a small team can actually work.
+In a market of 800 companies, the in-market group in any given week is typically a few dozen accounts. That is a list a small team can actually work. The same scoring applies to accounts that buy from a rival; see [how to win customers from a competitor in B2B](/blog/win-customers-from-competitor-b2b/).
 
 ## What to do in the week a signal appears
 

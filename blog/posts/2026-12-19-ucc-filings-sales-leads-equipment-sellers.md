@@ -48,7 +48,7 @@ Not every filing is a lead. Sort them into four groups.
 1. **New, specific equipment filings.** The company just bought or leased a named asset. Good for sellers of tooling, consumables, attachments, service contracts, training, safety and inspection, and integration work. Act within weeks, while the install is underway.
 2. **Filings approaching the five-year mark.** The original financing is near its end. For machine and fleet sellers, this is the replacement or refinance window. Start conversations 6 to 12 months ahead of the date.
 3. **Terminations.** A UCC-3 termination means the debt was paid off or refinanced. Paired with an older equipment filing, it can mean the asset is owned outright and may be due for replacement, or that the company just moved to a new lender.
-4. **Competitor-financed filings.** If a competitor's captive finance arm is the secured party, that account runs your competitor's equipment. That is useful for win-back and conversion campaigns, and for knowing which accounts to leave alone.
+4. **Competitor-financed filings.** If a competitor's captive finance arm is the secured party, that account runs your competitor's equipment. That is useful for win-back and conversion campaigns, and for knowing which accounts to leave alone. UCC data is one of several ways to [find out who a company's current vendor is](/blog/find-out-company-current-vendor/).
 
 Ignore blanket "all assets" filings from banks unless something else is happening at the account.
 

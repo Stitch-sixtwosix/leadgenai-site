@@ -36,7 +36,7 @@ Places to look, by industry:
 - **Vertical software:** job postings ask for experience with specific software ("must know [competitor] scheduling"). Login pages, customer portals and public integrations pages reveal what a company runs.
 - **Government buyers in any field:** contract award databases and purchasing records show the incumbent vendor, the contract value and, most usefully, the end date.
 
-Record what you find on your account list: the competitor, the source, the date you saw it and, if known, the contract term. Even a partial picture changes how you prioritize. The post on [mapping every account in a niche market](/blog/find-customers-niche-b2b-market/) covers building that list in the first place.
+Record what you find on your account list: the competitor, the source, the date you saw it and, if known, the contract term. Even a partial picture changes how you prioritize. For more sources by industry, see [how to find out who a company's current vendor is](/blog/find-out-company-current-vendor/). The post on [mapping every account in a niche market](/blog/find-customers-niche-b2b-market/) covers building that list in the first place.
 
 ## Step 2: Watch for the moments accounts are open to switching
 
